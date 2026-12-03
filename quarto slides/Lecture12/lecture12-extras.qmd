@@ -4,6 +4,38 @@ subtitle: "Lecture 12 extras: Mario Draghi, from \"whatever it takes\" to the Dr
 footer: "Lecture 12 extras"
 ---
 
+## In memoriam: Warren Buffett (1930-2026) {.smaller .dense .shrink}
+
+:::: {.columns}
+::: {.column width="22%"}
+![](buffett.jpg){height="150"}
+:::
+
+::: {.column width="78%"}
+Born in Omaha in 1930, student of **Benjamin Graham**, the father of value
+investing. In 1965 he took over **Berkshire Hathaway**, a failing textile
+mill, and made it a giant: insurance (GEICO), railways, energy, stakes in
+Coca-Cola and Apple. From 1965 to 2024 its shares gained about **20% a
+year**, against about **10%** for the S&P 500. CEO until the end of 2025; he
+died on 1 December 2026, aged 96.
+:::
+::::
+
+- **Value investing**: buy a wonderful business at a fair price, with a
+  **margin of safety**.
+- **Long term**: "Our favorite holding period is forever." Firms with a
+  lasting edge, a **moat**.
+- **Against the crowd**: "Be fearful when others are greedy." In 2008 he put
+  \$5 billion into Goldman Sachs.
+- **No dividends** (Lecture 10): Berkshire kept its cash, because he could
+  reinvest it better than shareholders could.
+- **Index funds for most people** (Lecture 5): he won a \$1 million bet that
+  an S&P 500 index fund would beat hedge funds over 2008-2017.
+- **Philanthropy**: pledged over 99% of his wealth; co-founded the Giving
+  Pledge in 2010.
+
+[Photo: US International Trade Administration (2015), public domain.]{.tiny}
+
 ## Plan
 
 A.  "Whatever it takes": the euro crisis and the speech of 26 July 2012
@@ -13,6 +45,7 @@ B.  The Draghi report on European competitiveness (2024)
 C.  Are leveraged buyouts really that profitable? For whom?
 
 D.  The Finance and Economics Papers Podcast
+
 
 ## A. Summer 2012: the euro under pressure {.smaller .shrink}
 
