@@ -1,0 +1,167 @@
+---
+title: "Corporate Finance"
+subtitle: "Review of Lectures 7 and 8: levering and unlevering"
+footer: "Review: levering and unlevering"
+---
+
+## The one idea behind everything {.smaller}
+
+::: {.box .box-a}
+A business has **one** level of risk. Borrowing does not change it. Borrowing
+only decides **who carries it**: the lenders or the shareholders.
+:::
+
+- Lenders are paid first, so they carry little risk. Shareholders take what is
+  left, so they carry most of it.
+
+- **More debt**: the same risk sits on fewer euros of equity. Each share
+  becomes riskier, while the business stays the same.
+
+- **Unlever** = take the effect of debt **out**, to see the risk of the
+  business alone.
+
+- **Lever** = put the effect of debt back **in**, to see the risk of the
+  shares.
+
+## Start with a small consulting firm {.smaller .shrink}
+
+- You create a consulting firm. You need **100,000 euros** for the office, the
+  computers and the first salaries.
+
+- In a good year the firm gains 10% in value, in a bad year it loses 10%.
+  Compare two ways to pay for it (thousands of euros, interest ignored):
+
+  | | You put in | Good year | Bad year | Your return |
+  |:--|:-:|:-:|:-:|:-:|
+  | No loan | 100 | 110 | 90 | $\pm 10\%$ |
+  | Loan of 50 | 50 | $110 - 50 = 60$ | $90 - 50 = 40$ | $\pm 20\%$ |
+
+- It is the **same firm**, with the same risk: $\pm 10\%$.
+
+- **Your money** is twice as risky. The bank gets its 50 back in both cases, so
+  your 50 carries all the ups and downs of a firm worth 100.
+
+::: {.box .box-a}
+The consulting firm is the business. Your 50 is the equity. The loan is the debt.
+:::
+
+## Three betas, three questions {.smaller .shrink}
+
+- Beta measures risk: how much something moves when the market moves. There are
+  three because we can ask about three different things.
+
+  | Beta | Also called | The question it answers |
+  |:-----|:------------------------------|:---------------------|
+  | $\beta^{U}_{E}$ | **unlevered** beta, **asset** beta, $\beta_{U}$ | How risky is the **business**? |
+  | $\beta^{L}_{E}$ | **levered** beta, **equity** beta, stock beta, $\beta_{E}$ | How risky are the **shares**? |
+  | $\beta_{D}$ | **debt** beta | How risky is the **debt**? |
+
+- What we see on the stock market is the beta of the **shares**,
+  $\beta^{L}_{E}$. It mixes two things: the business and the debt.
+
+- $\beta_{D}$ is close to zero for a safe firm. "Risk-free debt" means
+  $\beta_{D} = 0$.
+
+- Without debt, the shares **are** the business, so
+  $\beta^{L}_{E} = \beta^{U}_{E}$.
+
+## Unlever: put the pieces back together {.smaller}
+
+- The business belongs to the shareholders **and** the lenders. So its risk is
+  the **average** of theirs, weighted by what each one owns:
+  $$\beta^{U}_{E} = \frac{E}{E+D}\, \beta^{L}_{E} + \frac{D}{E+D}\, \beta_{D}$$
+
+- $E$ and $D$: market values of the equity and the debt. $E/(E+D)$ is the
+  share of the firm owned by shareholders, $D/(E+D)$ the share of the lenders.
+
+- **Example**: half equity with a beta of 2, half risk-free debt:
+  $$\beta^{U}_{E} = 0.5 \times 2 + 0.5 \times 0 = 1$$
+
+- The result is **below** the beta of the shares: the debt made them look
+  riskier than the business is.
+
+## Lever: the same formula, read backwards {.smaller}
+
+- Now we know the business and want the shares. Take the same formula and
+  isolate $\beta^{L}_{E}$:
+  $$\beta^{L}_{E} = \beta^{U}_{E} + \frac{D}{E}\,\big(\beta^{U}_{E} - \beta_{D}\big)$$
+
+- In words: risk of the shares = risk of the business **+ an extra for the
+  debt**. No debt, no extra.
+
+- **If the debt is risk-free** ($\beta_{D} = 0$), it becomes the short
+  version:
+
+::: {.box .box-a}
+$$\beta^{L}_{E} = \beta^{U}_{E}\,\Big(1 + \frac{D}{E}\Big)$$
+:::
+
+## Why do we need this? {.smaller}
+
+- You want the risk of a **project**, but a project has no share price, so no
+  beta. Borrow one from a listed firm in the **same business**.
+
+- Problem: that firm's beta contains **its own debt**. You want its business,
+  not its financing.
+
+  | Step | What you do | Why |
+  |:---:|:------------------------|:------------------------------|
+  | 1 | Find the beta of its shares | the only beta you can observe |
+  | 2 | **Unlever** with **its** $D/E$ | remove its debt, keep the business |
+  | 3 | **Lever** with **your** $D/E$ | add your own debt |
+
+- Stop after step 2 if you only need the risk of the project. Do step 3 if you
+  need the risk of **your shares**.
+
+## Example, step by step {.smaller}
+
+- **The comparable firm**: equity beta 1.5, $D/E = 1$. **Your firm**: same
+  business, $D/E = 0.5$. All debt is risk-free. No taxes.
+
+- **Step 1.** What do we have? A beta of shares, with debt inside:
+  $\beta^{L}_{E} = 1.5$.
+
+- **Step 2, unlever** with the comparable's $D/E$:
+  $$\beta^{U}_{E} = \frac{1.5}{1 + 1} = 0.75$$
+
+- Both firms do the same business, so **0.75 is also your business beta**.
+
+- **Step 3, lever** with your own $D/E$:
+  $$\beta^{L}_{E} = 0.75 \times (1 + 0.5) = 1.125$$
+
+- **Does it make sense?** Your shares (1.125) are riskier than the business
+  (0.75), but safer than the comparable's (1.5): you have less debt.
+
+## Returns follow the same rule {.smaller}
+
+- More risk means a higher required return, so the formulas are twins. Replace
+  $\beta$ by $r$ and nothing else changes:
+
+  | | Risk (beta) | Required return |
+  |:------|:--------------------|:--------------------|
+  | **Unlever** | $\beta^{U}_{E} = \frac{E}{E+D}\beta^{L}_{E} + \frac{D}{E+D}\beta_{D}$ | $r^{U}_{E} = \frac{E}{E+D}r^{L}_{E} + \frac{D}{E+D}r_{D}$ |
+  | **Lever** | $\beta^{L}_{E} = \beta^{U}_{E} + \frac{D}{E}(\beta^{U}_{E} - \beta_{D})$ | $r^{L}_{E} = r^{U}_{E} + \frac{D}{E}(r^{U}_{E} - r_{D})$ |
+
+- The bottom right is **MM Proposition II**. Tour moche SA, with $D/E = 1$:
+  $$r^{L}_{E} = 15\% + 1 \times (15\% - 5\%) = 25\%$$
+
+- **Watch out**: the short version $\times\,(1 + D/E)$ works for betas only.
+  Risk-free debt has a beta of zero, but its return is not zero.
+
+## Which formula do I use? {.smaller}
+
+- Ask two questions: is the debt risk-free? Are there taxes?
+
+  | Situation | To **lever** |
+  |:--|:--|
+  | No taxes, risk-free debt | $\beta^{L}_{E} = \beta^{U}_{E}\,\big(1 + \frac{D}{E}\big)$ |
+  | No taxes, risky debt | $\beta^{L}_{E} = \beta^{U}_{E} + \frac{D}{E}\,\big(\beta^{U}_{E} - \beta_{D}\big)$ |
+  | Taxes, risk-free debt (Lecture 9) | $\beta^{L}_{E} = \beta^{U}_{E}\,\big(1 + (1 - \tau_{C})\frac{D}{E}\big)$ |
+
+- To **unlever**, use the same line and solve for $\beta^{U}_{E}$.
+
+- $\tau_{C}$ is the corporate tax rate. Taxes soften the effect: the state
+  pays part of the interest, so each euro of debt adds less risk to the
+  shares.
+
+- Lectures 7 and 8 have **no taxes**: use the first two lines.
